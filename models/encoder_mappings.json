@@ -1,0 +1,40 @@
+{
+    "Soil Type": {
+        "Black": 0,
+        "Clayey": 1,
+        "Loamy": 2,
+        "Red": 3,
+        "Sandy": 4
+    },
+    "Crop Type": {
+        "Cotton": 0,
+        "Ginger": 1,
+        "Gram": 2,
+        "Groundnuts": 3,
+        "Maize": 4,
+        "Millets": 5,
+        "Paddy": 6,
+        "Pulses": 7,
+        "Sugarcane": 8,
+        "Tobacco": 9,
+        "Wheat": 10
+    },
+    "Fertilizer Name": {
+        "10-26-26": 0,
+        "14-35-14": 1,
+        "17-17-17": 2,
+        "20-20": 3,
+        "28-28": 4,
+        "DAP": 5,
+        "Urea": 6
+    },
+    "Fertilizer Name Inverse": {
+        "0": "10-26-26",
+        "1": "14-35-14",
+        "2": "17-17-17",
+        "3": "20-20",
+        "4": "28-28",
+        "5": "DAP",
+        "6": "Urea"
+    }
+}
